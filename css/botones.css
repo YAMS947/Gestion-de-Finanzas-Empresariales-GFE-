@@ -1,0 +1,41 @@
+.boton_principal{
+    color: #f5f5f5;
+    background: #1E3A8A;
+    width: 40%;
+    min-width: 150px;
+    max-width: 220px;
+    height: 2.5rem;
+    font-size: 2rem;
+    border: 1px solid #000;
+    padding-bottom: 40px;
+    padding-top: 5px;
+    cursor: pointer;
+}
+
+.boton_inicio_sesion{
+    width: 60% !important; 
+    min-width: 175px !important;
+    max-width: 220px !important;
+}
+
+.boton_añadir_tipo{
+    color: #FFF;
+    background-color: #1E3A8A;
+    border-radius: 50px;
+    width: 10% ; 
+    height: 10%;
+    min-width: 75px ;
+    max-width: 120px;
+    min-height: 75px ;
+    max-height: 120px;
+    font-size: 3.5rem;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.contenedor_boton_añadir_tipo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}

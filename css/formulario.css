@@ -1,0 +1,32 @@
+form{
+    padding-bottom: 5px;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.contenedor_input{
+    margin-bottom: 20px;
+}
+
+.contenedor_input > input{
+    background: #FFF !important;
+    border: 2px solid #1E3A8A !important;
+    border-radius: 15px !important;
+}
+
+.contenedor_input> label{
+    display: block;
+    text-align: left;
+    margin-left: 10px;
+    margin-bottom: 5px;
+    color: #1E3A8A;
+    font-size: 1.2rem;
+}
+
+.label_radio{
+    color: #1E3A8A;
+    font-size: 1.2rem;
+}
+
+
+

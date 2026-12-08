@@ -1,0 +1,145 @@
+@font-face {
+    font-family: 'TituloEncabezado';
+    src: url('../font/Montserrat-Bold.otf');
+}
+
+@font-face{
+    font-family: 'Titulos';
+    src: url('../font/Roboto-Bold.ttf');
+}
+
+@font-face {
+    font-family: 'Subtitulos';
+    src: url('../font/Roboto-Medium.ttf');
+}
+
+@font-face {
+    font-family: 'Contenido';
+    src: url(../font/Roboto-Regular.ttf);
+}
+
+/*650px*/
+@media (max-width: 650px){
+    .header_title{
+        display:none;
+    }
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'contenido';
+}
+
+
+:root{
+    --colorPrincipal:#1E3A8A;
+    --colorSecundario:#EEE;
+    --colorContenedorPrimario:#D8DEEF;
+    --colorAtencion1: #2E7D32;
+    --colorAtencion2: #A82623;
+    --colorPersonas: #0040F6;
+}
+
+header{
+    background: var(--colorPrincipal);
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0, 1rem;
+
+    min-height: 80px;
+}
+
+.header_title{
+    flex: 1;
+    
+    text-align: center;
+
+    font-family: 'TituloEncabezado';
+    font-size: 1.8rem;
+    color: var(--colorContenedorPrimario);
+
+    margin: 0;
+}
+
+.header_image{
+    width: auto;
+    height: 60px;
+
+    flex-shrink: 0;
+}
+
+.menu_container{
+    margin-top: 2vh;
+}
+
+.menu_hamburger{
+    background: none;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 40px;
+    height: 30px;
+    
+    cursor: pointer;
+
+    flex-shrink: 0;
+
+    margin-top: 1rem;
+}
+
+.menu_hamburger span
+{
+    display: block;
+
+    width: 100%;
+    height: 4px;
+
+    background-color: var(--colorContenedorPrimario);
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+footer{
+    background: var(--colorPrincipal);
+}
+
+footer>p{
+    color: var(--colorContenedorPrimario);
+    padding: 15px;
+}
+
+body{
+    background: var(--colorSecundario);
+}
+
+.contenedor_datos{
+    border-radius: 10px;
+    border: 3px, var(--colorPrincipal);
+    background: var(--colorContenedorPrimario);
+}
+
+input{
+    border-radius: 10px;
+}
+
+h2{
+    font-family: 'Titulos';
+    color: var(--colorPrincipal);
+}
+
+h3{
+    font-family: 'subtitulos';
+    color: var(--colorPrincipal);
+}
+
+h5{
+    font-family: 'contenido';
+    color: var(--colorPrincipal);
+}

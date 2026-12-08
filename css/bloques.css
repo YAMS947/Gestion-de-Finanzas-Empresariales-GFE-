@@ -1,0 +1,97 @@
+.contenedor_principal {
+    background-color: #D8DEEF;
+    border: 2px solid #1E3A8A;
+    border-radius: 15px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.contenedor_entradas{
+    background-color: #FFFFFF;
+    border: 2px solid #B50073;
+    border-radius: 15px;
+    color: #2E7D32;
+    margin: 8%;
+    padding-top: 2%;
+}
+
+.contenedor_salidas{
+    background-color: #FFFFFF;
+    border: 2px solid #B50073;
+    border-radius: 15px;
+    color: #A82623;
+    margin: 8%;
+    padding-top: 2%;
+}
+
+.contenedor_personas{
+    background-color: #FFFFFF;
+    border: 2px solid #0040F6;
+    border-radius: 15px;
+    color: #1E3A8A;
+    margin: 8%;
+    padding-top: 2%;
+}
+
+.contenedor_tipos{
+    background-color: #FFFFFF;
+
+    /* Estos dos colores deberían ser cambiados dinamicamente
+    para cada elemento del html.
+    También debe ser el mismo color para los dos atributos. 
+    Voy a usar el mismo color para todos los bloques de tipos
+    para evitar trabajo extra
+    pd: Lo quiero mucho profe Tamayo*/
+    border: 2px solid #FF5500;
+    color: #FF5500;
+
+    border-radius: 15px;
+    margin: 8%;
+    padding-top: 2%;
+}
+
+
+.contenedor_entradas > div,
+.contenedor_personas> div,
+.contenedor_salidas> div,
+.contenedor_tipos > div,
+.contenedor_interior_base {
+    margin-top: 10px;
+}
+
+/* Aquí sobrepongo atributos para bloques en específico a partir 
+de un bloque anteriormente hecho */
+.bloques_index{
+    margin-left: 20% !important;
+    margin-right: 20% !important;
+}
+
+
+/* Aquí creo un contenedor base del cual solo le cambio el color con las clases
+posteriores, pude haber hecho todo la anterior así pero se me ocurrio cuando ya tenía casi 
+todas las páginas hechas.
+Lo voy a usar para los bloques de la fila inferior de la página reportes.html */
+
+.contenedor_interior_base{
+    background-color: #FFFFFF;
+    border: 2px solid;
+    border-radius: 15px;
+    margin: 8%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+
+.contenedor_color_verde{
+    border-color: #2E7D32;
+    color: #2E7D32;
+}
+
+.contenedor_color_azul{
+    border-color: #0040F6;
+    color: #0040F6;
+}
+
+.contenedor_color_rojo{
+    border-color: #A82623;
+    color: #A82623;
+}
